@@ -315,6 +315,7 @@
     }
   </style>
   <link rel="stylesheet" href="website-review.css">
+  <link rel="stylesheet" href="desktop-layout.css">
 </head>
 <body>
   <nav class="nav" aria-label="Primary navigation">
@@ -338,12 +339,12 @@
   </nav>
 
   <main id="top">
-    <section class="hero-blue">
+    <section class="hero-blue story-hero">
       <div class="container hero-grid">
         <div>
           <p class="eyebrow">From chaos to ORDIYA.</p>
           <h1>Your handwriting. Digitized. Scheduled. Organized.</h1>
-          <p class="hero-copy">Type a thought, photograph a note, or speak a reminder. Review the details before you save them to the right day.</p>
+          <p class="hero-copy">Write it. Snap it. Say it. Turn a note, a photo, or a thought you say out loud into an entry you can check and save for the right day.</p>
           <div class="hero-actions">
             <a href="#capture" class="button-primary">See how it works</a>
           </div>
@@ -374,7 +375,7 @@
       </div>
     </section>
 
-    <section class="statement-light">
+    <section class="statement-light story-intro">
       <div class="container statement-grid">
         <div>
           <span class="section-kicker">Made for real life</span>
@@ -384,28 +385,47 @@
       </div>
     </section>
 
-    <section class="capture-modes" id="capture">
+    <section class="capture-modes story-modes" id="capture">
       <div class="container">
         <div class="section-intro">
           <span class="section-kicker">Capture your way</span>
           <h2 class="section-heading">Write it. Snap it. Say it.</h2>
           <p class="section-description">Use the input that fits the moment, then review the title, date, time, and captured content before saving.</p>
         </div>
-        <div class="feature-card-grid">
+        <div class="feature-card-grid story-mode-list">
           <article class="feature-card">
-            <span class="capture-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h10M4 12h7M4 17h5"/><path d="m15 16 4-4 2 2-4 4-3 1z"/></svg></span>
-            <h3>Type it.</h3>
-            <p>Start with a reminder, appointment, list, or idea. Choose a date, shape the details, and save it where you expect to find it.</p>
+            <div class="mode-copy">
+              <span class="capture-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h10M4 12h7M4 17h5"/><path d="m15 16 4-4 2 2-4 4-3 1z"/></svg></span>
+              <h3>Write it.</h3>
+              <p>That reminder on your desk or idea in the margin? Type it into ORDIYA. Give it a title, pick a date, and save it where you’ll look for it later.</p>
+            </div>
+            <figure class="mode-visual">
+              <div class="mode-phone"><div class="mode-screen"><strong>ORDIYA · TYPE</strong><span>Note</span><p>Bring the library books.</p><span>Review</span><p>Title · Return library books<br>Date · Saturday</p></div></div>
+              <figcaption>Illustrated example · typed reminder</figcaption>
+            </figure>
           </article>
           <article class="feature-card">
-            <span class="capture-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h3l2-2h6l2 2h3v12H4z"/><circle cx="12" cy="13" r="4"/></svg></span>
-            <h3>Snap it.</h3>
-            <p>Photograph a handwritten note, sticky note, or short list. Review the extracted text and confirm the details before saving.</p>
+            <div class="mode-copy">
+              <span class="capture-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h3l2-2h6l2 2h3v12H4z"/><circle cx="12" cy="13" r="4"/></svg></span>
+              <h3>Snap it.</h3>
+              <p>Take a photo of a sticky note, handwritten appointment, or short list. Check the text ORDIYA picks up and correct the details before you save.</p>
+              <a href="#demo">See the photo walkthrough</a>
+            </div>
+            <figure class="mode-visual">
+              <div class="mode-phone"><div class="mode-screen"><strong>ORDIYA · PHOTO</strong><span>Text from photo</span><p>Dentist<br>9/25 · 4pm</p><span>Review</span><p>Title · Dentist<br>Starts · Sep 25, 4:00 PM</p></div></div>
+              <figcaption>Illustrated example · photo review</figcaption>
+            </figure>
           </article>
           <article class="feature-card">
-            <span class="capture-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M9 21h6"/></svg></span>
-            <h3>Say it.</h3>
-            <p>Speak a reminder or idea when typing is inconvenient. Review the transcript, choose the date, and save the thought while it is fresh.</p>
+            <div class="mode-copy">
+              <span class="capture-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M9 21h6"/></svg></span>
+              <h3>Say it.</h3>
+              <p>Say a reminder or idea when typing can wait. Read back the transcript, fix anything that came through wrong, and save what you meant.</p>
+            </div>
+            <figure class="mode-visual">
+              <div class="mode-phone"><div class="mode-screen"><strong>ORDIYA · VOICE</strong><span>Transcript</span><p>Call Sam on Tuesday.</p><span>Review</span><p>Title · Call Sam<br>Date · Tuesday</p></div></div>
+              <figcaption>Illustrated example · voice transcript</figcaption>
+            </figure>
           </article>
         </div>
       </div>

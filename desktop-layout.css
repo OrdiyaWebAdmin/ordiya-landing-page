@@ -1,0 +1,36 @@
+/* Desktop layout revision: keep the phone first screen compact. */
+.story-hero h1 { letter-spacing: -.032em; }
+.story-hero .hero-copy { line-height: 1.55; }
+.story-intro { background: #e8edf6; }
+.story-intro .statement-grid { grid-template-columns: minmax(0, 720px); gap: 19px; }
+.story-intro .statement-copy { max-width: 660px; }
+.story-hero .hero-capture-card img { object-position: center; }
+.story-modes .story-mode-list { grid-template-columns: 1fr; gap: 0; }
+.story-modes .feature-card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .92fr); align-items: center; gap: clamp(20px, 5vw, 74px); min-height: 0; padding: clamp(26px, 6vw, 76px) 0; border: 0; border-top: 1px solid #dce3ef; border-radius: 0; background: transparent; box-shadow: none; }
+.story-modes .feature-card h3 { font-size: clamp(30px, 4vw, 50px); letter-spacing: -.028em; }
+.story-modes .feature-card .capture-icon { margin-bottom: 16px; }
+.mode-copy a { display: inline-flex; align-items: center; min-height: 44px; margin-top: 10px; color: #214fa5; text-decoration: underline; text-underline-offset: 4px; }
+.mode-visual { display: grid; justify-items: center; gap: 14px; padding: 25px 18px 17px; margin: 0; min-width: 0; border-radius: 26px; background: #e9eff9; }
+.feature-card:nth-child(2) .mode-visual { background: #e7edf1; }
+.feature-card:nth-child(3) .mode-visual { background: #eaeaf5; }
+.mode-visual figcaption { color: #42506c; text-align: center; font-size: 13px; }
+.mode-phone { width: min(100%, 260px); padding: 7px; border-radius: 23px; background: #182842; box-shadow: 0 12px 24px #162f5826; }
+.mode-screen { display: grid; gap: 6px; padding: 13px; border-radius: 17px; color: #162842; background: white; }
+.mode-screen strong { padding: 9px 10px; border-radius: 7px; color: white; background: #315fbf; font-size: 12px; letter-spacing: .06em; }
+.mode-screen span { display: block; margin-top: 5px; color: #435775; font: 650 12px/1.2 system-ui,sans-serif; }
+.story-modes .mode-screen p { padding: 7px 8px; border-radius: 6px; color: #172d50; background: #f2f6ff; font-size: 14px; line-height: 1.42; }
+@media (min-width: 981px) {
+  .hero-blue.story-hero { padding: 92px 0 117px; }
+  .story-hero h1 { font-size: clamp(45px, 3.7vw, 56px); line-height: 1.08; }
+  .story-hero .hero-capture-card img { aspect-ratio: 10 / 15; }
+  .story-hero .hero-capture-card:nth-child(2) { transform: translateY(44px); }
+  .story-hero .hero-capture-card:nth-child(3) img { object-position: 68% center; }
+}
+@media (min-width: 761px) and (max-width: 980px) {
+  .story-hero .hero-capture-grid { max-width: 550px; }
+  .story-hero .hero-capture-card img { aspect-ratio: 5 / 7; }
+}
+@media (max-width: 760px) {
+  .story-modes .feature-card { grid-template-columns: minmax(0, 1fr); }
+  .story-hero .hero-copy { line-height: 1.43; }
+}
